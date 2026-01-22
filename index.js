@@ -1,6 +1,6 @@
 const express = require ('express')
 const app = express();
-const port = 5300;
+const port = 5500;
 const music = [
     {id:1, artistName:'Frank Edwards', songName:'Ogene Doh', genre:'Gospel', linkToSong:'https://res.cloudinary.com/dt9uv7wxr/video/upload/v1767976110/04_Ogene_Doh_umdpnl.mp3', songImage: 'https://i0.wp.com/www.ceenaija.com/wp-content/uploads/2022/01/Dunsin-Oyekan-Always-God.webp?fit=500%2C463&ssl=1'},
     {id:2, artistName:'Neeja', songName:'I_Still_Got_Joy_In_Chaos', genre:'Gospel', linkToSong:'https://res.cloudinary.com/dt9uv7wxr/video/upload/v1767974752/Neeja_-_I_Still_Got_Joy_In_Chaos_Gospelafri1.com_xeurx0.mp3', songImage: 'https://i0.wp.com/gospelsong.com.ng/wp-content/uploads/2023/06/images-8.jpeg'},
